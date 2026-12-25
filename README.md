@@ -1,11 +1,15 @@
-<img src="sand.svg" width="100%" alt="woyd — делаю программы из песка">
+<p align="center"><img src="sand.svg" width="100%" alt="woyd, Sandgram"></p>
 
-### Sandgram
+<p align="center">
+<a href="https://github.com/gridz4218-commits/sandgram-desktop/releases/latest"><img src="download.svg" height="52" alt="Скачать для Windows"></a>&nbsp;
+<a href="https://t.me/alacud"><img src="telegram.svg" height="52" alt="Telegram"></a>&nbsp;
+<a href="https://github.com/gridz4218-commits/sandgram-desktop"><img src="code.svg" height="52" alt="Код"></a>
+</p>
 
-Неофициальный Telegram для Windows, чёрно-белый и из песка. У каждого чата своя фигура: галактика, планета, цветок, чёрная дыра. Переходишь в другой чат — песок пересыпается.
+<h3 align="center">Чёрно-белый Telegram с живым песком на фоне</h3>
 
-**[Скачать последнюю версию](https://github.com/gridz4218-commits/sandgram-desktop/releases/latest)** · [Код](https://github.com/gridz4218-commits/sandgram-desktop) · [Все версии](https://github.com/gridz4218-commits/sandgram-desktop/releases)
+<p align="center">У каждого чата своя фигура. Открываешь другой чат, и песок пересыпается в новую.</p>
 
-Дальше — версия для macOS.
+<p align="center"><a href="https://github.com/gridz4218-commits/sandgram-desktop/releases/latest"><img src="https://github.com/gridz4218-commits/sandgram-desktop/releases/latest/download/chat.png" width="860" alt="Окно Sandgram"></a></p>
 
-Telegram: [@alacud](https://t.me/alacud)
+<p align="center"><sub>Сейчас есть для Windows, версия для macOS следующая. На скрине примеры чатов. Неофициальный клиент на открытом коде Telegram Desktop.</sub></p>
